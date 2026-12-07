@@ -3,6 +3,12 @@
 A macOS menu bar mixer written in Swift/SwiftUI. Requires macOS 14.4 or later. No kernel extension or
 virtual audio driver: it uses Core Audio process taps.
 
+## Download
+
+Get the latest zip from [Releases](https://github.com/cfdrstudio/soundMixer/releases/latest) (Apple silicon),
+unzip it and drag SoundMixer to Applications. The app is not notarized by Apple, so macOS blocks it the first
+time: open it once, then go to System Settings › Privacy & Security and click **Open Anyway**.
+
 ## Build and run
 
 Build, install in `/Applications` and open:
