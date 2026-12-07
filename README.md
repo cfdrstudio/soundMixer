@@ -94,4 +94,8 @@ when you use the headphone search.
 swift test
 ```
 
+## Licence
+
+[MIT](LICENSE). Headphone profiles downloaded in the app come from the AutoEq project and are covered by its own licence.
+
 Made by [CFDR Studio](https://cfdr.au).
